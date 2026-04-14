@@ -1,0 +1,23 @@
+{
+  "overview": "Professional website for an elevator services company serving Madhya Pradesh and nearby regions. Showcases service coverage across 20 cities, highlights key value propositions, and provides easy contact options.",
+  "features": [
+    "Hero section with company tagline and CTA",
+    "Service area coverage for 20+ cities across MP",
+    "Why Choose Us with 5 value proposition cards",
+    "City service grid with all major and extended service areas",
+    "Contact section with phone, WhatsApp, and email links",
+    "Fully responsive design for mobile and desktop",
+    "Sticky navigation header with smooth scroll"
+  ],
+  "category": "business",
+  "tags": [
+    "elevator",
+    "services",
+    "madhya-pradesh",
+    "india",
+    "b2b",
+    "landing-page",
+    "maintenance"
+  ],
+  "last_updated": "2026-04-14T04:38:07.659Z"
+}
